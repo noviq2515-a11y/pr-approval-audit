@@ -1,0 +1,1 @@
+{"bin":{"pr-approval-audit":"./bin/pr-approval-audit.mjs"},"description":"Count merged PRs that were self-approved, unapproved, or approved-then-changed. Read-only; nothing leaves your machine.","engines":{"node":">=18"},"license":"MIT","name":"pr-approval-audit","scripts":{"test":"node --test"},"type":"module","version":"0.1.0"}
